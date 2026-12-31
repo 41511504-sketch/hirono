@@ -1,0 +1,154 @@
+/* ==========================================
+   小野同好會 自訂樣式
+   Bootstrap 5.0 負責排版，這裡只改顏色、字型與圖片比例
+   ========================================== */
+
+/* 顏色取自小野本人：怪獸裝的暗紅、條紋上衣的深藍、海報的黃 */
+:root {
+    --hirono-red: #5c1a1f;
+    --hirono-red-dark: #431216;
+    --hirono-navy: #262f56;
+    --hirono-yellow: #e3b91c;
+    --hirono-mist: #eceef6;
+    --hirono-ink: #23242b;
+}
+
+body {
+    font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    color: var(--hirono-ink);
+    line-height: 1.8;
+}
+
+h1, h2, h3, h4, h5, .navbar-brand {
+    font-family: "LXGW WenKai TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    font-weight: 700;
+    line-height: 1.4;
+    text-wrap: balance;         /* 標題換行時不會只剩一個字 */
+}
+
+a { color: var(--hirono-navy); }
+a:hover { color: var(--hirono-red); }
+
+/* 鍵盤操作時看得到目前位置 */
+a:focus-visible,
+.btn:focus-visible,
+.accordion-button:focus-visible {
+    outline: 3px solid var(--hirono-yellow);
+    outline-offset: 2px;
+    box-shadow: none;
+}
+
+/* ---------- 選單 ---------- */
+.bg-hirono { background-color: var(--hirono-red); }
+
+.navbar-dark .navbar-nav .nav-link { color: rgba(255, 255, 255, .8); }
+.navbar-dark .navbar-nav .nav-link:hover,
+.navbar-dark .navbar-nav .nav-link.active { color: #fff; }
+
+.dropdown-item.active,
+.dropdown-item:active { background-color: var(--hirono-red); }
+
+/* ---------- 按鈕 ---------- */
+.btn-hirono {
+    color: #fff;
+    background-color: var(--hirono-red);
+    border-color: var(--hirono-red);
+}
+.btn-hirono:hover {
+    color: #fff;
+    background-color: var(--hirono-red-dark);
+    border-color: var(--hirono-red-dark);
+}
+
+/* ---------- 首頁輪播 ---------- */
+.carousel-item img {
+    height: 600px;
+    object-fit: cover;          /* 圖片裁切但不變形 */
+}
+.carousel-item::after {         /* 底部加深，白字才清楚 */
+    content: "";
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
+    height: 55%;
+    background: linear-gradient(transparent, rgba(20, 10, 12, .85));
+}
+.carousel-caption { z-index: 2; }
+.carousel-indicators { z-index: 3; }
+
+/* ---------- 內頁橫幅 ---------- */
+.page-banner {
+    min-height: 300px;
+    padding: 3rem 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: #fff;
+    background-size: cover;
+    background-position: center;
+}
+.page-banner p { max-width: 32em; margin-bottom: 0; }
+
+/* ---------- 卡片與圖片 ---------- */
+.card-img-top,
+.photo-cover {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+.photo-round {
+    width: 100%;
+    max-width: 260px;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* ---------- 表格 ---------- */
+.table-hirono thead th {
+    color: #fff;
+    background-color: var(--hirono-red);
+    border-color: var(--hirono-red);
+}
+.table td, .table th { vertical-align: middle; }
+.table .nowrap { white-space: nowrap; }
+.table .event-name { min-width: 5.5em; }
+
+/* ---------- 表單 ---------- */
+.card-header { background-color: var(--hirono-mist); }
+.form-control:focus,
+.form-select:focus,
+.form-check-input:focus {
+    border-color: var(--hirono-navy);
+    box-shadow: 0 0 0 .2rem rgba(38, 47, 86, .2);
+}
+.form-check-input:checked {
+    background-color: var(--hirono-red);
+    border-color: var(--hirono-red);
+}
+
+/* ---------- 常見問題 ---------- */
+.accordion-button:not(.collapsed) {
+    color: var(--hirono-red);
+    background-color: var(--hirono-mist);
+}
+
+/* ---------- 頁尾：上緣鋸齒取自小野的角色海報 ---------- */
+.site-footer {
+    margin-top: 4rem;
+    padding: 2.5rem 1.5rem 1.5rem;
+    background-color: var(--hirono-yellow);
+    -webkit-mask: conic-gradient(from 135deg at top, #0000, #000 1deg 89deg, #0000 90deg) 50% 0 / 28px 14px repeat-x,
+                  linear-gradient(#000 0 0) 0 13px / 100% 100% no-repeat;
+    mask: conic-gradient(from 135deg at top, #0000, #000 1deg 89deg, #0000 90deg) 50% 0 / 28px 14px repeat-x,
+          linear-gradient(#000 0 0) 0 13px / 100% 100% no-repeat;
+}
+.site-footer p { margin-bottom: .25rem; }
+.site-footer a { color: var(--hirono-ink); }
+
+/* ---------- 手機版 ---------- */
+@media (max-width: 767.98px) {
+    .carousel-item img { height: 420px; }
+    .table td, .table th { padding-left: .3rem; padding-right: .3rem; }
+    .table .event-name { min-width: 5em; }
+    .page-banner { min-height: 220px; padding: 2rem 1.25rem; }
+}

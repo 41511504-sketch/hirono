@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <!-- 中文字型 -->
+    <link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- 自訂樣式 -->
+    <link href="css/style.css" rel="stylesheet">
+
+    <title>首頁｜小野同好會</title>
+</head>
+<body>
+    <div class="container">
+
+        <!-- 選單 Navbar -->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-hirono sticky-top" aria-label="主選單">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">小野同好會</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="展開選單">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">首頁</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="events.html">近期活動</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="booking.html">線上報名</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                認識小野
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                                <li><a class="dropdown-item" href="story.html">角色故事</a></li>
+                                <li><a class="dropdown-item" href="series.html">系列年表</a></li>
+                                <li><a class="dropdown-item" href="store.html">逛店紀錄</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="team.html">製作群</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- 輪播 Carousel -->
+        <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="第 1 張"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="第 2 張"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="第 3 張"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="media/hirono-monster.jpg" class="d-block w-100" alt="穿著暗紅色怪獸裝的小野大型公仔" style="object-position: 18% 12%;">
+                    <div class="carousel-caption">
+                        <h5 class="fs-3">小野，不太笑的小男孩</h5>
+                        <p>穿上怪獸裝，也藏不住一臉倔強。</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="media/road-journal.jpg" class="d-block w-100" alt="小野 Road Journal 系列的店內陳列" style="object-position: center 30%;">
+                    <div class="carousel-caption">
+                        <h5 class="fs-3">Road Journal 旅行主題</h5>
+                        <p>把公仔帶上路，記下每一站的心情。</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="media/popmart-store.jpg" class="d-block w-100" alt="POP MART 門市入口" style="object-position: center 30%;">
+                    <div class="carousel-caption">
+                        <h5 class="fs-3">一起去逛店</h5>
+                        <p>看新品、拍照，順便交換重複的款式。</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">上一張</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">下一張</span>
+            </button>
+        </div>
+
+        <main>
+            <!-- 網站介紹 -->
+            <section class="py-5">
+                <h1><span class="d-inline-block">把說不出口的心情，</span><span class="d-inline-block">收進小盒子</span></h1>
+                <p class="lead mb-0">我們是一群喜歡 Hirono 小野的收藏者，每個月辦交換會、攝影散步和手作課。第一次抽盲盒的人，也歡迎直接來。</p>
+            </section>
+
+            <!-- 三欄卡片 -->
+            <h2 class="h3 mb-3">一月活動</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="media/blind-boxes.jpg" class="card-img-top" alt="店內整面牆的盲盒">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title h5">新年盲盒交換會</h3>
+                            <p class="card-text mb-1">2027/01/16（六）　台北</p>
+                            <p class="card-text">帶重複的款式來，換一隻你還沒有的。</p>
+                            <a href="events.html" class="btn btn-hirono mt-auto align-self-start">詳細內容</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="media/showroom.jpg" class="card-img-top" alt="展示大型公仔的白色展間">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title h5">小野攝影散步</h3>
+                            <p class="card-text mb-1">2027/01/23（六）　台中</p>
+                            <p class="card-text">帶一隻公仔出門，學怎麼用手機拍出故事感。</p>
+                            <a href="events.html" class="btn btn-hirono mt-auto align-self-start">詳細內容</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="media/display-table.jpg" class="card-img-top" alt="擺滿公仔與吊飾的展示檯">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title h5">展示盒手作課</h3>
+                            <p class="card-text mb-1">2027/01/30（六）　高雄</p>
+                            <p class="card-text">從裁板到打燈，做一個放得下六隻公仔的展示盒。</p>
+                            <a href="events.html" class="btn btn-hirono mt-auto align-self-start">詳細內容</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 兩欄圖文 -->
+            <section class="row align-items-center g-4 pt-5 mt-3">
+                <div class="col-md-8">
+                    <h2>小野是誰？</h2>
+                    <p>小野（Hirono）在 2021 年推出，由藝術家 Lang 創作。他是一名內向、憂鬱的小男孩，臉上有雀斑，嘴角常常往下垂。比起可愛，小野更想讓你看見悲傷、勇敢和渴望自由的那一面。</p>
+                    <a href="story.html">看完整的角色故事</a>
+                </div>
+                <div class="col-md-4 text-center">
+                    <img src="media/hirono-portrait.jpg" class="photo-round" alt="海報上的小野：紅棕色頭髮、雀斑、條紋上衣">
+                </div>
+            </section>
+        </main>
+
+        <!-- 頁尾 Footer -->
+        <footer class="site-footer">
+            <p>小野同好會：網頁設計課程期末作品，非 POP MART 官方網站。</p>
+            <p>活動內容為練習用的虛構資料。<a href="team.html#credits">圖片與資料來源</a></p>
+        </footer>
+
+    </div>
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <!-- 中文字型 -->
+    <link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- 自訂樣式 -->
+    <link href="css/style.css" rel="stylesheet">
+
+    <title>線上報名｜小野同好會</title>
+</head>
+<body>
+    <div class="container">
+
+        <!-- 選單 Navbar -->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-hirono sticky-top" aria-label="主選單">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">小野同好會</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="展開選單">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">首頁</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="events.html">近期活動</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="booking.html">線上報名</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                認識小野
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                                <li><a class="dropdown-item" href="story.html">角色故事</a></li>
+                                <li><a class="dropdown-item" href="series.html">系列年表</a></li>
+                                <li><a class="dropdown-item" href="store.html">逛店紀錄</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="team.html">製作群</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- 橫幅 -->
+        <header class="page-banner" style="background-image: linear-gradient(90deg, rgba(20, 10, 12, .82), rgba(20, 10, 12, .25)), url('media/road-journal.jpg'); background-position: center 35%;">
+            <h1 class="display-5">線上報名</h1>
+            <p class="lead">填好基本資料，選一場活動，就完成了。</p>
+        </header>
+
+        <main class="pt-5">
+            <!-- 報名表單 -->
+            <form id="bookingForm" novalidate>
+                <p>標有 <span class="text-danger">*</span> 的欄位必填。</p>
+
+                <!-- 基本資料 -->
+                <div class="card mb-4">
+                    <h2 class="card-header h5 mb-0 py-3">基本資料</h2>
+                    <div class="card-body">
+                        <div class="row g-3">
+                            <div class="col-md-4">
+                                <label for="userName" class="form-label">姓名 <span class="text-danger">*</span></label>
+                                <input type="text" class="form-control" id="userName" autocomplete="name" required>
+                                <div class="invalid-feedback">請填寫姓名。</div>
+                            </div>
+                            <div class="col-md-4">
+                                <label for="birthday" class="form-label">生日</label>
+                                <input type="date" class="form-control" id="birthday">
+                            </div>
+                            <fieldset class="col-md-4">
+                                <legend class="form-label fs-6">性別</legend>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="gender" id="genderM" value="男">
+                                    <label class="form-check-label" for="genderM">男</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="gender" id="genderF" value="女">
+                                    <label class="form-check-label" for="genderF">女</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="gender" id="genderN" value="不透露" checked>
+                                    <label class="form-check-label" for="genderN">不透露</label>
+                                </div>
+                            </fieldset>
+                            <div class="col-md-4">
+                                <label for="mobile" class="form-label">手機 <span class="text-danger">*</span></label>
+                                <input type="tel" class="form-control" id="mobile" placeholder="0912345678" pattern="09[0-9]{8}" autocomplete="tel" required>
+                                <div class="invalid-feedback">請填寫 09 開頭的 10 位數字。</div>
+                            </div>
+                            <div class="col-md-4">
+                                <label for="homePhone" class="form-label">家裡電話</label>
+                                <input type="tel" class="form-control" id="homePhone">
+                            </div>
+                            <div class="col-md-4">
+                                <label for="email" class="form-label">電子郵件 <span class="text-danger">*</span></label>
+                                <input type="email" class="form-control" id="email" placeholder="name@example.com" autocomplete="email" required>
+                                <div class="invalid-feedback">請填寫正確的電子郵件。</div>
+                            </div>
+                            <div class="col-12">
+                                <label for="address" class="form-label">住址</label>
+                                <input type="text" class="form-control" id="address" autocomplete="street-address">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 活動資料 -->
+                <div class="card mb-4">
+                    <h2 class="card-header h5 mb-0 py-3">活動資料</h2>
+                    <div class="card-body">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="eventSelect" class="form-label">想參加哪一場 <span class="text-danger">*</span></label>
+                                <select class="form-select" id="eventSelect" required>
+                                    <option value="">請選擇</option>
+                                    <option value="swap-0116">2027/01/16（六）　新年盲盒交換會　台北</option>
+                                    <option value="photo-0123">2027/01/23（六）　小野攝影散步　台中</option>
+                                    <option value="craft-0130">2027/01/30（六）　展示盒手作課　高雄</option>
+                                    <option value="swap-0220">2027/02/20（六）　盲盒交換會　台中</option>
+                                    <option value="swap-0313">2027/03/13（六）　盲盒交換會　高雄</option>
+                                    <option value="swap-0327">2027/03/27（六）　盲盒交換會　台北</option>
+                                    <option value="photo-0227">2027/02/27（六）　攝影散步　台北</option>
+                                    <option value="photo-0306">2027/03/06（六）　攝影散步　高雄</option>
+                                    <option value="photo-0320">2027/03/20（六）　攝影散步　台南</option>
+                                    <option value="craft-0221">2027/02/21（日）　展示盒手作課　台北</option>
+                                    <option value="craft-0314">2027/03/14（日）　展示盒手作課　台中</option>
+                                    <option value="craft-0328">2027/03/28（日）　展示盒手作課　台南</option>
+                                </select>
+                                <div class="invalid-feedback">請選擇一場活動。</div>
+                            </div>
+                            <div class="col-md-3">
+                                <label for="startDate" class="form-label">候補日期（起）</label>
+                                <input type="date" class="form-control" id="startDate">
+                            </div>
+                            <div class="col-md-3">
+                                <label for="endDate" class="form-label">候補日期（迄）</label>
+                                <input type="date" class="form-control" id="endDate">
+                                <div class="invalid-feedback">結束日期不能早於開始日期。</div>
+                            </div>
+                            <fieldset class="col-12">
+                                <legend class="form-label fs-6">候補時可以參加的時段</legend>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="checkbox" id="time1" value="週六上午">
+                                    <label class="form-check-label" for="time1">週六上午</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="checkbox" id="time2" value="週六下午">
+                                    <label class="form-check-label" for="time2">週六下午</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="checkbox" id="time3" value="週日上午">
+                                    <label class="form-check-label" for="time3">週日上午</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="checkbox" id="time4" value="週日下午">
+                                    <label class="form-check-label" for="time4">週日下午</label>
+                                </div>
+                            </fieldset>
+                        </div>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-hirono">送出報名</button>
+                <button type="reset" class="btn btn-outline-secondary">清除</button>
+
+                <div id="formResult" class="alert alert-success mt-4 d-none" role="status" tabindex="-1">
+                    資料填寫正確。這是課程練習用的表單，資料不會送出，也不會儲存。
+                </div>
+            </form>
+        </main>
+
+        <!-- 頁尾 Footer -->
+        <footer class="site-footer">
+            <p>小野同好會：網頁設計課程期末作品，非 POP MART 官方網站。</p>
+            <p>活動內容為練習用的虛構資料。<a href="team.html#credits">圖片與資料來源</a></p>
+        </footer>
+
+    </div>
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+    <!-- 表單檢查 -->
+    <script>
+// 線上報名表單：檢查欄位，並顯示結果
+// 這是課程練習，資料不會送出，也不會儲存
+
+const form = document.getElementById('bookingForm');
+const startDate = document.getElementById('startDate');
+const endDate = document.getElementById('endDate');
+const result = document.getElementById('formResult');
+
+// 從活動頁按「報名」進來時，自動選好那一場
+const eventId = new URLSearchParams(location.search).get('event');
+if (eventId) {
+    document.getElementById('eventSelect').value = eventId;
+}
+
+// 結束日期不能早於開始日期
+function checkDates() {
+    const wrong = startDate.value && endDate.value && endDate.value < startDate.value;
+    endDate.setCustomValidity(wrong ? '結束日期不能早於開始日期' : '');
+}
+startDate.addEventListener('change', checkDates);
+endDate.addEventListener('change', checkDates);
+
+form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    checkDates();
+    form.classList.add('was-validated');   // Bootstrap 會標示哪些欄位有錯
+
+    if (form.checkValidity()) {
+        result.classList.remove('d-none');
+        result.focus();
+    } else {
+        result.classList.add('d-none');
+        form.querySelector(':invalid').focus();
+    }
+});
+
+form.addEventListener('reset', function () {
+    form.classList.remove('was-validated');
+    result.classList.add('d-none');
+    endDate.setCustomValidity('');
+});
+    </script>
+</body>
+</html>
